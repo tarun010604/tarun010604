@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi 👋, I'm Tarun M R
 
-<!--
-**tarun010604/tarun010604** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Java Full Stack Developer | Electronics & Communication Engineer
 
-Here are some ideas to get you started:
+I'm a passionate Java Full Stack Developer with experience in building scalable web applications using Java, JSP, Servlets, Hibernate, MySQL, and React. I enjoy solving real-world problems and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 B.E. Electronics and Communication Engineering
+- 💼 Java Full Stack Developer
+- 🌱 Currently learning Spring Boot & Microservices
+- 💻 Interested in Backend Development and Full Stack Development
+- 📍 Tamil Nadu, India
+- 📫 Reach me on LinkedIn
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+- Java
+- JavaScript
+- SQL
+- HTML
+- CSS
+
+### Backend
+- JSP
+- Servlets
+- Hibernate
+- JDBC
+- Spring Boot (Learning)
+
+### Frontend
+- React
+- HTML
+- CSS
+- JavaScript
+
+### Database
+- MySQL
+
+### Tools
+- Eclipse
+- VS Code
+- Git
+- GitHub
+- Maven
+- Apache Tomcat
+
+---
+
+## 📌 Featured Projects
+
+### 🍽️ Mess Bill Management System
+Java • JSP • Servlets • Hibernate • MySQL
+
+Features:
+- Student Management
+- Attendance Tracking
+- Bill Generation
+- Payment Processing
+- Email Notifications
+
+Repository:
+https://github.com/tarun010604/mess-bill-management-system
+
+---
+
+
+
+## 📫 Connect with Me
+
+GitHub:
+https://github.com/tarun010604
+
+LinkedIn:
+(Add your LinkedIn URL)
+
+LeetCode:
+https://leetcode.com/u/Tarun010604/
