@@ -73,11 +73,14 @@ https://github.com/tarun010604/mess-bill-management-system
 
 ## 📫 Connect with Me
 
+Portfolio:
+https://tarun-portfolio-ten-navy.vercel.app/
+
 GitHub:
 https://github.com/tarun010604
 
 LinkedIn:
-(Add your LinkedIn URL)
+www.linkedin.com/in/tarun-mr
 
 LeetCode:
 https://leetcode.com/u/Tarun010604/
